@@ -1,0 +1,44 @@
+data_root: /data/put_here/yuntian/datasetSelect
+catalog: dataset/catalog.yaml
+
+model:
+  encoder: vitl
+  features: 256
+  out_channels: [256, 512, 1024, 1024]
+  use_clstoken: true
+  localhub: true
+  freeze_encoder: false
+
+train:
+  datasets: [scannet, matterport3d, ark]
+  gpus: [0, 1, 2, 3, 4, 5, 6, 7]
+  epochs: 60
+  batch_per_gpu: 6
+  encoder_lr_per_gpu: 1.0e-8
+  decoder_lr_per_gpu: 1.0e-5
+  weight_decay: 0.01
+  workers: 8
+  split: 0.9
+  seed: 42
+  validate_every: 1
+  amp: true
+  tensorboard: true
+  augmentation: false
+  augment_intrinsics: false
+  laplace_sampling: false
+  pose_slots: 500
+  shared_poses: true
+
+infer:
+  dataset: hammer
+  checkpoint: checkpoints/PnP_Depth.pth
+  output: predictions
+  gpu: 0
+  batch_size: 1
+  workers: 4
+  min_frequency: 0.002
+  points_per_entity: 500
+  sample_seed: null
+  refine: false
+  keep_id_ratio: 1.0
+  mask_seed: 42

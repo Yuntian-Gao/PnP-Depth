@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+logs/
+predictions/

@@ -1,0 +1,10 @@
+# PnP_Depth on Linux x86_64 with Python 3.10.18 and CUDA 11.7 wheels.
+--extra-index-url https://download.pytorch.org/whl/cu117
+torch==1.13.0+cu117
+torchvision==0.14.0+cu117
+numpy==1.26.4
+opencv-python==4.10.0.84
+PyYAML==6.0.2
+huggingface-hub==1.13.0
+tensorboard==2.20.0
+tqdm==4.66.5

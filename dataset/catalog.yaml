@@ -1,0 +1,8 @@
+# Relative folders use data_root. Default subdirectories are rgb, depth and mask.
+ark: {folder: ARKselect, imageDir: sample_wide, depthDir: sample_depth, entityDir: sample_mask, intrinsicDir: sample_calib}
+scannet: {folder: scann_net, imageDir: sampled_rgb, depthDir: sampled_depth, entityDir: sampled_mask, intrinsicDir: sampled_calib}
+matterport3d: {folder: MatterPort3D, imageDir: rgb_sample, depthDir: depth_sample, entityDir: mask_part_60000_, intrinsicDir: calib_sample}
+hammer: {folder: hammerPocess, imageDir: sample_rgb, depthDir: sample_depth, entityDir: sample_mask, intrinsicDir: sample_calib}
+grapNet_seen: {folder: /data/put_here/yuntian/GraspNet_seen, intrinsicDir: calib}
+grapNet_similar: {folder: /data/put_here/yuntian/GraspNet_similar, intrinsicDir: calib}
+grapNet_novel: {folder: /data/put_here/yuntian/GraspNet_novel, intrinsicDir: calib}
